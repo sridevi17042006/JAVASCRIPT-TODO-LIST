@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Form</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+
+<h2>Student Form</h2>
+
+<!-- FORM TABLE -->
+<table>
+  <tr>
+    <td>Name</td>
+    <td><input type="text" id="name"></td>
+  </tr>
+
+  <tr>
+    <td>Age</td>
+    <td><input type="number" id="age"></td>
+  </tr>
+
+  <tr>
+    <td>Gender</td>
+    <td>
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+    </td>
+  </tr>
+
+  <tr>
+    <td>Course</td>
+    <td>
+      <select id="course">
+        <option value="">Select</option>
+        <option>Python</option>
+        <option>Java</option>
+        <option>JavaScript</option>
+      </select>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Email</td>
+    <td><input type="email" id="email"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">
+      <button onclick="addStudent()">Add</button>
+    </td>
+  </tr>
+</table>
+
+<!-- OUTPUT TABLE -->
+<h2>Student Details</h2>
+
+<table id="studentTable">
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Course</th>
+    <th>Gender</th>
+    <th>Email</th>
+    <th>Action</th>
+  </tr>
+</table>
+<script src="script.js"> </script>
+
+
+
+</body>
+</html>

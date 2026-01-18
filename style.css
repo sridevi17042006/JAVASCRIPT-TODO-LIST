@@ -1,0 +1,80 @@
+ /* Page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0aeed;
+  padding: 20px;
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* Form table */
+table {
+  width: 60%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: solid;
+  border-color: black;
+}
+
+/* Table cells */
+td, th {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+  border: solid;
+  border-color: black;
+}
+
+/* Input fields and select */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+select {
+  width: 90%;
+  padding: 6px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  border: solid;
+  border-color: black;
+}
+
+/* Radio buttons spacing */
+input[type="radio"] {
+  margin-left: 10px;
+}
+
+/* Add button */
+button {
+  padding: 8px 20px;
+  background-color: #fa1c58;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+  background-color: #fa1c58;
+}
+
+/* Student details table header */
+#studentTable th {
+  background-color: #fa1c58;
+  color: white;
+}
+
+/* Delete button style */
+#studentTable button {
+  background-color: #6556bd;
+  padding: 5px 10px;
+}
+
+#studentTable button:hover {
+  background-color: #6556bd;
+}
